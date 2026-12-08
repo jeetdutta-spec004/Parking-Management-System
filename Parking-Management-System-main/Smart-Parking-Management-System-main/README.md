@@ -95,6 +95,6 @@ Contributions are welcome! Feel free to fork this repo, open an issue, or submit
 
 
 ## 👨‍💻 Author
-### Arpan Dey
-- adey011003@gmail.com
-- https://portfolioarpan.infinityfree.me/
+### Jeet Dutta
+- 2004jeetdutta@gmail.com 
+  
